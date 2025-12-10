@@ -20,7 +20,7 @@ resource "aws_instance" "myec2" {
   ami = "ami-068c0051b15cdb816"
   instance_type = "t2.micro"
   subnet_id     = aws_subnet.example.id
-  tags {
+  tags = {
     Name = "klabs-ec2"
   }
 }
